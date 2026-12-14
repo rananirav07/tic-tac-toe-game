@@ -3,40 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TIC TAC TOE</title>
-    <link rel="stylesheet" href="ttt1.css">
+    <meta name="theme-color" content="#101310">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <p>-----oxoxoxo------</p>
-        <h2>Tic Tac Toe</h2>
-        <p>-----MANIA------   </p>
-    </header>
+    <main class="arcade">
+        <header class="masthead">
+            <div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div>
+                <h1>Tic-Tac-Toe</h1>
+                <p>Three in a row wins the round.</p>
+            </div>
+        </header>
 
-    <div class="msgcontainer hide">
-        <p id="msg">winner</p>
-    </div>
-    
-    <div class="container">
-        <div class="game">
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
+        <div class="layout">
+            <section class="play" aria-label="Play Tic-Tac-Toe">
+                <p id="game-status" role="status"></p>
+                <div class="board" role="group" aria-label="Game board" aria-describedby="board-help">
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                    <button type="button" class="cell"></button>
+                </div>
+                <div class="round-actions">
+                    <button type="button" id="new-round" class="primary">New round</button>
+                    <button type="button" id="undo">Undo move</button>
+                </div>
+                <p id="board-help">Use the arrow keys to move, then Enter or Space to play.</p>
+            </section>
+
+            <aside class="sidebar" aria-label="Game settings and scores">
+                <section class="panel" aria-labelledby="mode-label">
+                    <fieldset>
+                        <legend id="mode-label">Game mode</legend>
+                        <div class="mode-options">
+                            <label><input type="radio" name="mode" value="local" checked><span>Two players</span></label>
+                            <label><input type="radio" name="mode" value="computer"><span>Vs. computer</span></label>
+                        </div>
+                    </fieldset>
+                    <div id="difficulty-field" hidden>
+                        <label for="difficulty">Difficulty</label>
+                        <select id="difficulty">
+                            <option value="easy">Easy</option>
+                            <option value="medium">Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+                </section>
+
+                <section class="panel" aria-labelledby="score-title">
+                    <h2 id="score-title">Scoreboard</h2>
+                    <dl class="scores">
+                        <div><dt id="label-x">Player X</dt><dd id="score-x" class="x-score">0</dd></div>
+                        <div><dt id="label-o">Player O</dt><dd id="score-o" class="o-score">0</dd></div>
+                        <div><dt>Draws</dt><dd id="score-draw">0</dd></div>
+                    </dl>
+                    <button type="button" id="reset-scores" class="quiet">Reset scores</button>
+                </section>
+            </aside>
         </div>
-    </div>
-    <button id="score"></button>
-    <button id="new">New Game</button>
-    <button class="reset">RESET</button>
-    <script src="ttt.js"></script>
-    
-
-
-    
+        <noscript><p>Enable JavaScript to play.</p></noscript>
+    </main>
 </body>
 </html>
