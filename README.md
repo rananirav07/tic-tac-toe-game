@@ -1,31 +1,19 @@
 # 🎮 Tic Tac Toe
 
-A responsive and interactive Tic Tac Toe game built using **HTML**, **CSS**, and **JavaScript**. The game allows two players to compete on the same device with automatic win detection, draw detection, and restart functionality.
+Play Tic-Tac-Toe on one device against another player or the computer. X opens each round.
 
----
+## Features
 
-## 📸 Screenshots
+- Local two-player mode and three computer difficulties. Easy plays randomly, Medium looks for immediate wins and blocks, and Hard uses minimax.
+- Win and draw detection, highlights for winning cells, and separate scoreboards for local and computer play.
+- Undo during a round. In computer mode, this takes back your last move and the computer’s reply if it has played.
+- New Round clears the board. Reset Scores clears scores for the current mode.
+- The browser remembers game mode, difficulty, and scores.
+- Use the arrow keys to navigate the board and Enter or Space to place a mark.
 
-### Home Screen
-![Home](screenshot1.png)
+## Original screenshots
 
-### Gameplay
-![Gameplay](screenshot2.png)
-
-### Winner Announcement
-![Winner](screenshot3.png)
-
----
-
-## ✨ Features
-
-- 🎯 Two-player gameplay
-- 🏆 Automatic winner detection
-- 🤝 Draw detection
-- 🔄 New Game button
-- ♻️ Reset Game option
-- 📱 Fully responsive design
-- 🎨 Clean and modern user interface
+![Original home screen](screenshot1.png)
 
 ---
 
@@ -57,7 +45,7 @@ tic-tac-toe/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tic-tac-toe.git
+git clone https://github.com/rananirav07/tic-tac-toe-game.git
 ```
 
 2. Open the project folder.
@@ -80,10 +68,7 @@ git clone https://github.com/YOUR_USERNAME/tic-tac-toe.git
 
 ## 📌 Future Improvements
 
-- 🤖 Add AI opponent
-- 🌙 Dark Mode
 - 🔊 Sound Effects
-- 💾 Scoreboard
 - 🌐 Online Multiplayer
 
 ---
