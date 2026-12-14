@@ -1,5 +1,7 @@
 # 🎮 Tic Tac Toe
 
+**[Live Demo](https://rananirav07.github.io/tic-tac-toe-game/)**
+
 Play Tic-Tac-Toe on one device against another player or the computer. X opens each round.
 
 ## Features
